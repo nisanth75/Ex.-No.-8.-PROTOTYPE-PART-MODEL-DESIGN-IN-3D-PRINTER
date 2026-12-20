@@ -46,6 +46,7 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="1600" height="900" alt="f6b8e000-ef9f-4086-99ba-74d1529384cc" src="https://github.com/user-attachments/assets/ffe60723-b71c-4451-88ef-5c7c29469eb5" />
 
 ### Name:
 ### Register Number:
